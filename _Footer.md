@@ -1,3 +1,1 @@
-テスト
-
-テスト
+[クリーンアーキテクチャについて](https://github.com/gBenkyous/DevStudyHub/wiki/%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
